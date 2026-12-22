@@ -1,0 +1,36 @@
+# Python & sanal ortam
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# IDE & işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model ağırlıkları, çıktılar ve loglar
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+runs/
+outputs/
+*.log
+.env
+
+# Video dosyaları (küçük demo tutacaksan istisna aç)
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
