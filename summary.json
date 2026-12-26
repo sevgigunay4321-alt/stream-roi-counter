@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "source": "sample.mp4",
+    "model": "yolo11n.pt",
+    "resolution": "1920x1080",
+    "line_y": 648,
+    "total_frames": 395,
+    "elapsed_sec": 21.71,
+    "avg_fps": 18.19,
+    "total_count": 4
+  },
+  "events": [
+    {
+      "timestamp": "2026-12-26T03:34:13",
+      "frame": 2,
+      "object_id": 1,
+      "cy": 807,
+      "line_y": 648,
+      "conf": 0.796
+    },
+    {
+      "timestamp": "2026-12-26T03:34:13",
+      "frame": 8,
+      "object_id": 2,
+      "cy": 831,
+      "line_y": 648,
+      "conf": 0.759
+    },
+    {
+      "timestamp": "2026-12-26T03:34:15",
+      "frame": 36,
+      "object_id": 3,
+      "cy": 804,
+      "line_y": 648,
+      "conf": 0.669
+    },
+    {
+      "timestamp": "2026-12-26T03:34:22",
+      "frame": 170,
+      "object_id": 5,
+      "cy": 809,
+      "line_y": 648,
+      "conf": 0.632
+    }
+  ]
+}
